@@ -13,11 +13,14 @@ Research data companion for *Identifying Urban Cooling Priorities Around Tourist
 
 - SISParnas, Ministry of Tourism, Indonesia: public reference-attraction records; individual source record links appear in the site index. https://sisparnas.kemenpar.go.id/
 - geoBoundaries gbOpen Indonesia ADM2 2020 (BPS, WFP, OCHA ROAP), CC BY 3.0 IGO: boundary geometry. https://www.geoboundaries.org/
-- OpenStreetMap contributors, ODbL 1.0: optional map tiles served directly by OpenStreetMap; no tile imagery redistributed. https://www.openstreetmap.org/copyright
+- OpenStreetMap contributors, ODbL 1.0: default map tiles served directly by OpenStreetMap; no tile imagery redistributed. https://www.openstreetmap.org/copyright
 - USGS Landsat Collection 2 Level-2 surface temperature; Google Dynamic World V1; ESA WorldCover v200 2021; JRC Global Surface Water v1.4; CHIRPS v2 rainfall reference climatology. The companion includes derived observation values only, not source imagery. Product/source links are available on the website.
 - Leaflet software is included with its original BSD license at assets/vendor/leaflet/LICENSE.
 - Author-generated scientific figures (native QGIS layouts, charts, Draw.io diagram exports and VOSviewer visualisations) accompany the analysis; third-party publisher PDFs are not distributed.
 
 ## Using the atlas
 
-The static site reads local derived datasets and works without network connections in reference-geography mode. The optional attributed OpenStreetMap basemap requires internet. CSVs in data/ contain the verified public-safe observation values and reference-site index. All values and coordinate precision are preserved; null scientific measurements remain unavailable.
+The static site reads local derived datasets and works without network connections in reference-geography mode. The default attributed OSM Standard basemap requires internet. The selected-location Google Satellite button opens the official Google Maps website in satellite mode, without billing or an API key; no satellite tiles are embedded, cached or redistributed. CSVs in data/ contain the verified public-safe observation values and reference-site index. All values and coordinate precision are preserved; null scientific measurements remain unavailable.
+
+Google Maps URLs (official, no key required): https://developers.google.com/maps/documentation/urls/get-started . Satellite imagery is externally delivered visual context only; not a source of the research measurements.
+The optional, on-demand fixed site 09 satellite iframe was generated from Google Maps consumer Share → Embed a map and its satellite preview verified on 28 Dec 2026. The browser loads it directly from Google with its attribution; it does not overlay research data or reproduce tiles. Dynamic selected-site buttons cover all ten verified coordinates.
