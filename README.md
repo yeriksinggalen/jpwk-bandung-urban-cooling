@@ -1,0 +1,23 @@
+# Bandung Urban Cooling Research Atlas
+
+Research data companion for *Identifying Urban Cooling Priorities Around Tourist Attractions in Bandung* (2022–2025). It presents validated scenario observations, original scientific figures and an interactive reference-geography atlas. This companion is not an official journal or government site.
+
+## Results and interpretation
+
+- 10 verified reference sites, 30 full-radius buffers (200/300/500 m), four observation years and four validated specifications.
+- 480 scenario observations; 188 eligible, 292 excluded. The main six-month 4 K specification has 120 rows (67 eligible).
+- The 300 m equal-weight annual screening is conditional on within-year eligible sites. A minimum cohort of five is required. Missing rankings are not zeros. The screening is not a measure of human thermal comfort or causal cooling effects.
+- Complete four-year persistence classification is unavailable for all specification/radius/weight groups. Partial rankable-year signals must not be interpreted as four-year persistence.
+
+## Data provenance and attribution
+
+- SISParnas, Ministry of Tourism, Indonesia: public reference-attraction records; individual source record links appear in the site index. https://sisparnas.kemenpar.go.id/
+- geoBoundaries gbOpen Indonesia ADM2 2020 (BPS, WFP, OCHA ROAP), CC BY 3.0 IGO: boundary geometry. https://www.geoboundaries.org/
+- OpenStreetMap contributors, ODbL 1.0: optional map tiles served directly by OpenStreetMap; no tile imagery redistributed. https://www.openstreetmap.org/copyright
+- USGS Landsat Collection 2 Level-2 surface temperature; Google Dynamic World V1; ESA WorldCover v200 2021; JRC Global Surface Water v1.4; CHIRPS v2 rainfall reference climatology. The companion includes derived observation values only, not source imagery. Product/source links are available on the website.
+- Leaflet software is included with its original BSD license at assets/vendor/leaflet/LICENSE.
+- Author-generated scientific figures (native QGIS layouts, charts, Draw.io diagram exports and VOSviewer visualisations) accompany the analysis; third-party publisher PDFs are not distributed.
+
+## Using the atlas
+
+The static site reads local derived datasets and works without network connections in reference-geography mode. The optional attributed OpenStreetMap basemap requires internet. CSVs in data/ contain the verified public-safe observation values and reference-site index. All values and coordinate precision are preserved; null scientific measurements remain unavailable.

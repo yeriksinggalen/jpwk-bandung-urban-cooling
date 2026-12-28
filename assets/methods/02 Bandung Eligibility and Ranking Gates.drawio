@@ -1,0 +1,86 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net" agent="draw.io Desktop" version="33.0.9" type="device">
+  <diagram id="02-bandung-eligibility-and-ranking-gates" name="Page-1">
+    <mxGraphModel dx="1440" dy="1010" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1440" pageHeight="1010" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="frame1" value="" style="rounded=0;fillColor=#FFFFFF;strokeColor=#222222;strokeWidth=2.4;" vertex="1" parent="1">
+          <mxGeometry x="8" y="8" width="1424" height="994" as="geometry" />
+        </mxCell>
+        <mxCell id="frame2" value="" style="rounded=0;fillColor=#FFFFFF;strokeColor=#222222;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="16" y="16" width="1408" height="978" as="geometry" />
+        </mxCell>
+        <mxCell id="base" value="&lt;b&gt;Fixed mapped-land baseline&lt;/b&gt;&lt;br&gt;Recognised WorldCover v200 classes, except permanent water (80).&lt;br&gt;Veto observed JRC historical water occurrence at least 90%.&lt;br&gt;Mapped class coverage at least 0.999999; eligible cell land at least 80%." style="rounded=1;whiteSpace=wrap;html=1;arcSize=8;strokeWidth=1.5;fontColor=#203B41;fontFamily=Arial;fontSize=18;spacing=10;align=center;verticalAlign=middle;fillColor=#E4F0EE;strokeColor=#38676E;" vertex="1" parent="1">
+          <mxGeometry x="40" y="40" width="690" height="112" as="geometry" />
+        </mxCell>
+        <mxCell id="basebad" value="&lt;b&gt;Ineligible or unknown mapped support&lt;/b&gt;&lt;br&gt;Retain mapped area and disagreement.&lt;br&gt;Do not classify unknown as land." style="rounded=1;whiteSpace=wrap;html=1;arcSize=8;strokeWidth=1.5;fontColor=#203B41;fontFamily=Arial;fontSize=18;spacing=10;align=center;verticalAlign=middle;fillColor=#FCF0E8;strokeColor=#B66435;" vertex="1" parent="1">
+          <mxGeometry x="910" y="40" width="490" height="112" as="geometry" />
+        </mxCell>
+        <mxCell id="st" value="&lt;b&gt;Joint thermal and optical QA&lt;/b&gt;&lt;br&gt;QA_PIXEL, QA_RADSAT, finite valid calibrated measurements.&lt;br&gt;ST_QA at most 4 K, ST_CDIST at least 1 km; daily support at least 60%.&lt;br&gt;At least 3 distinct valid days per 100 m cell." style="rounded=1;whiteSpace=wrap;html=1;arcSize=8;strokeWidth=1.5;fontColor=#203B41;fontFamily=Arial;fontSize=18;spacing=10;align=center;verticalAlign=middle;fillColor=#F4F6F5;strokeColor=#526B70;" vertex="1" parent="1">
+          <mxGeometry x="40" y="200" width="690" height="122" as="geometry" />
+        </mxCell>
+        <mxCell id="stbad" value="&lt;b&gt;No valid Landsat measurement&lt;/b&gt;&lt;br&gt;No interpolation of missing ASTER inputs.&lt;br&gt;Retain actual exclusion and observation counts." style="rounded=1;whiteSpace=wrap;html=1;arcSize=8;strokeWidth=1.5;fontColor=#203B41;fontFamily=Arial;fontSize=18;spacing=10;align=center;verticalAlign=middle;fillColor=#FCF0E8;strokeColor=#B66435;" vertex="1" parent="1">
+          <mxGeometry x="910" y="200" width="490" height="122" as="geometry" />
+        </mxCell>
+        <mxCell id="dw" value="&lt;b&gt;Dynamic World QA&lt;/b&gt;&lt;br&gt;Maximum class confidence at least 0.60; exclude water and flooded vegetation.&lt;br&gt;Daily support at least 60% of eligible area.&lt;br&gt;At least 5 separate valid days for label and probability series." style="rounded=1;whiteSpace=wrap;html=1;arcSize=8;strokeWidth=1.5;fontColor=#203B41;fontFamily=Arial;fontSize=18;spacing=10;align=center;verticalAlign=middle;fillColor=#F4F6F5;strokeColor=#526B70;" vertex="1" parent="1">
+          <mxGeometry x="40" y="370" width="690" height="112" as="geometry" />
+        </mxCell>
+        <mxCell id="dwbad" value="&lt;b&gt;Invalid or insufficient DW support&lt;/b&gt;&lt;br&gt;No forced non-built classification;&lt;br&gt;label and probability counts remain separate." style="rounded=1;whiteSpace=wrap;html=1;arcSize=8;strokeWidth=1.5;fontColor=#203B41;fontFamily=Arial;fontSize=18;spacing=10;align=center;verticalAlign=middle;fillColor=#FCF0E8;strokeColor=#B66435;" vertex="1" parent="1">
+          <mxGeometry x="910" y="370" width="490" height="112" as="geometry" />
+        </mxCell>
+        <mxCell id="buf" value="&lt;b&gt;Common annual buffer measurement&lt;/b&gt;&lt;br&gt;At least 80% common valid mapped-terrestrial area;&lt;br&gt;at least 3 full 100 m cell equivalents; area consistency checks.&lt;br&gt;120 primary rows: 67 eligible, 53 excluded." style="rounded=1;whiteSpace=wrap;html=1;arcSize=8;strokeWidth=1.5;fontColor=#203B41;fontFamily=Arial;fontSize=18;spacing=10;align=center;verticalAlign=middle;fillColor=#F4F6F5;strokeColor=#526B70;" vertex="1" parent="1">
+          <mxGeometry x="40" y="530" width="690" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="bufbad" value="&lt;b&gt;53 excluded primary rows&lt;/b&gt;&lt;br&gt;Keep expected site-year-radius keys, reasons,&lt;br&gt;counts and coverage; science metrics are blank." style="rounded=1;whiteSpace=wrap;html=1;arcSize=8;strokeWidth=1.5;fontColor=#203B41;fontFamily=Arial;fontSize=18;spacing=10;align=center;verticalAlign=middle;fillColor=#FCF0E8;strokeColor=#B66435;" vertex="1" parent="1">
+          <mxGeometry x="910" y="530" width="490" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="rank" value="&lt;b&gt;Annual relative ranking&lt;/b&gt;&lt;br&gt;n at least 5 eligible sites per year and radius; p=(mean rank-1)/(n-1).&lt;br&gt;H=p(LST), V=1-p(NDVI), B=p(built-label share); S=(H+V+B)/3.&lt;br&gt;Highest category at composite percentile at least 0.80." style="rounded=1;whiteSpace=wrap;html=1;arcSize=8;strokeWidth=1.5;fontColor=#203B41;fontFamily=Arial;fontSize=18;spacing=10;align=center;verticalAlign=middle;fillColor=#F0F3F6;strokeColor=#56747D;" vertex="1" parent="1">
+          <mxGeometry x="40" y="692" width="690" height="113" as="geometry" />
+        </mxCell>
+        <mxCell id="rankbad" value="&lt;b&gt;Eligible but unrankable&lt;/b&gt;&lt;br&gt;2022: n=3 at each radius; no annual ranking.&lt;br&gt;Constant component: tied midrank; constant composite: no rank." style="rounded=1;whiteSpace=wrap;html=1;arcSize=8;strokeWidth=1.5;fontColor=#203B41;fontFamily=Arial;fontSize=18;spacing=10;align=center;verticalAlign=middle;fillColor=#FCF0E8;strokeColor=#B66435;" vertex="1" parent="1">
+          <mxGeometry x="910" y="692" width="490" height="113" as="geometry" />
+        </mxCell>
+        <mxCell id="persist" value="&lt;b&gt;Four-year persistence decision&lt;/b&gt;&lt;br&gt;300 m and equal weights; 4 rankable years required.&lt;br&gt;Persistent if at least 3 of 4 highest-priority years." style="rounded=1;whiteSpace=wrap;html=1;arcSize=8;strokeWidth=1.5;fontColor=#203B41;fontFamily=Arial;fontSize=18;spacing=10;align=center;verticalAlign=middle;fillColor=#DCEEEA;strokeColor=#2A6D6B;" vertex="1" parent="1">
+          <mxGeometry x="40" y="860" width="690" height="104" as="geometry" />
+        </mxCell>
+        <mxCell id="partial" value="&lt;b&gt;Incomplete persistence panel&lt;/b&gt;&lt;br&gt;No four-year classification available.&lt;br&gt;Report exactly-three-rankable-year indicator separately." style="rounded=1;whiteSpace=wrap;html=1;arcSize=8;strokeWidth=1.5;fontColor=#203B41;fontFamily=Arial;fontSize=18;spacing=10;align=center;verticalAlign=middle;fillColor=#FCF0E8;strokeColor=#B66435;" vertex="1" parent="1">
+          <mxGeometry x="910" y="860" width="490" height="104" as="geometry" />
+        </mxCell>
+        <mxCell id="e1" value="Fail" style="edgeStyle=none;rounded=0;html=1;endArrow=block;endFill=1;strokeWidth=1.6;strokeColor=#496871;fontFamily=Arial;fontSize=15;fontColor=#203B41;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.5;entryX=0;entryY=0.5;exitPerimeter=1;entryPerimeter=1;" edge="1" parent="1" source="base" target="basebad">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e2" value="Pass" style="edgeStyle=none;rounded=0;html=1;endArrow=block;endFill=1;strokeWidth=1.6;strokeColor=#496871;fontFamily=Arial;fontSize=15;fontColor=#203B41;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;entryX=0.5;entryY=0;exitPerimeter=1;entryPerimeter=1;" edge="1" parent="1" source="base" target="st">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e3" value="Fail" style="edgeStyle=none;rounded=0;html=1;endArrow=block;endFill=1;strokeWidth=1.6;strokeColor=#496871;fontFamily=Arial;fontSize=15;fontColor=#203B41;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.5;entryX=0;entryY=0.5;exitPerimeter=1;entryPerimeter=1;" edge="1" parent="1" source="st" target="stbad">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e4" value="Pass" style="edgeStyle=none;rounded=0;html=1;endArrow=block;endFill=1;strokeWidth=1.6;strokeColor=#496871;fontFamily=Arial;fontSize=15;fontColor=#203B41;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;entryX=0.5;entryY=0;exitPerimeter=1;entryPerimeter=1;" edge="1" parent="1" source="st" target="dw">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e5" value="Fail" style="edgeStyle=none;rounded=0;html=1;endArrow=block;endFill=1;strokeWidth=1.6;strokeColor=#496871;fontFamily=Arial;fontSize=15;fontColor=#203B41;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.5;entryX=0;entryY=0.5;exitPerimeter=1;entryPerimeter=1;" edge="1" parent="1" source="dw" target="dwbad">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e6" value="Pass" style="edgeStyle=none;rounded=0;html=1;endArrow=block;endFill=1;strokeWidth=1.6;strokeColor=#496871;fontFamily=Arial;fontSize=15;fontColor=#203B41;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;entryX=0.5;entryY=0;exitPerimeter=1;entryPerimeter=1;" edge="1" parent="1" source="dw" target="buf">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e7" value="Fail" style="edgeStyle=none;rounded=0;html=1;endArrow=block;endFill=1;strokeWidth=1.6;strokeColor=#496871;fontFamily=Arial;fontSize=15;fontColor=#203B41;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.5;entryX=0;entryY=0.5;exitPerimeter=1;entryPerimeter=1;" edge="1" parent="1" source="buf" target="bufbad">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e8" value="Pass" style="edgeStyle=none;rounded=0;html=1;endArrow=block;endFill=1;strokeWidth=1.6;strokeColor=#496871;fontFamily=Arial;fontSize=15;fontColor=#203B41;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;entryX=0.5;entryY=0;exitPerimeter=1;entryPerimeter=1;" edge="1" parent="1" source="buf" target="rank">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e9" value="No rank" style="edgeStyle=none;rounded=0;html=1;endArrow=block;endFill=1;strokeWidth=1.6;strokeColor=#496871;fontFamily=Arial;fontSize=15;fontColor=#203B41;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.5;entryX=0;entryY=0.5;exitPerimeter=1;entryPerimeter=1;" edge="1" parent="1" source="rank" target="rankbad">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e10" value="Ranked" style="edgeStyle=none;rounded=0;html=1;endArrow=block;endFill=1;strokeWidth=1.6;strokeColor=#496871;fontFamily=Arial;fontSize=15;fontColor=#203B41;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;entryX=0.5;entryY=0;exitPerimeter=1;entryPerimeter=1;" edge="1" parent="1" source="rank" target="persist">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e11" value="Incomplete" style="edgeStyle=none;rounded=0;html=1;endArrow=block;endFill=1;strokeWidth=1.6;strokeColor=#496871;fontFamily=Arial;fontSize=15;fontColor=#203B41;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.5;entryX=0;entryY=0.5;exitPerimeter=1;entryPerimeter=1;" edge="1" parent="1" source="persist" target="partial">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
