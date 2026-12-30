@@ -28,3 +28,8 @@ The optional, on-demand fixed site 09 satellite iframe was generated from Google
 Study-area map revision: OSM Standard through native QGIS QuickMapServices, displayed at 42% opacity; © OpenStreetMap contributors, ODbL. Natural-colour optical inset is USGS Landsat 9 Collection 2 Level-2 surface reflectance, 2 August 2025 (STAC item LC09_L2SP_122065_20250802_02_T1, Microsoft Planetary Computer distribution); 30 m, 4 km window around Margacinta Park, 100% QA-clear. This is visual context only, not Google imagery or a change to the research calculations.
 
 The full-radius and annual conditional priority maps retain original geometry, values, ranks, extents and scales. The native QGIS layouts use the same OSM Standard street backdrop below research features (42% and 24% opacity, respectively), with source attribution. The regional inset and four annual panels are retained; OSM is visual context, not a measurement.
+
+
+## Public evidence compendium
+
+[Preview and freely download the public appendix PDF](appendix/public-evidence-compendium.pdf). It maps appendix categories to public source-derived outputs; the original confidential reviewer files and protected third-party evidence are excluded.
